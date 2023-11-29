@@ -4,6 +4,8 @@
 ## Language support
 
 * PHPDoc is correctly attached to attributed declarations
+* Improved PHP 8.0-8.2 support
+* Initial PHP8.3 support
 
 ## Validation
 
